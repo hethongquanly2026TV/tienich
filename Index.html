@@ -1,0 +1,295 @@
+﻿
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f4f7fb">
+<title>Hệ thống tiện ích</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #243247;
+    background: linear-gradient(135deg, #f4f7fb, #eef3f9, #f8fafc);
+}
+
+.page {
+    width: min(960px, 100%);
+    margin: auto;
+    padding: 34px 20px 50px;
+}
+
+/* THÔNG TIN CHỦ SỞ HỮU */
+.owner {
+    padding: 26px 30px;
+    border: 1px solid #e1e8f0;
+    border-radius: 18px;
+    background: white;
+    box-shadow: 0 10px 30px rgba(31,57,86,.07);
+}
+
+.eyebrow {
+    margin: 0 0 10px;
+    color: #718198;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.owner-name {
+    margin: 0 0 15px;
+    color: #1e5f91;
+    font-size: 30px;
+    font-weight: 750;
+}
+
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 24px;
+    color: #52657b;
+    font-size: 18px;
+}
+
+.contact strong {
+    color: #30465f;
+}
+
+/* TIÊU ĐỀ */
+.heading {
+    text-align: center;
+    margin: 20px 0 28px;
+}
+
+.heading h1 {
+    margin: 0;
+    color: #205f91;
+    font-size: clamp(25px, 5vw, 36px);
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.heading p {
+    margin-top: 8px;
+    color: #7b8a9d;
+    font-size: 20px;
+}
+
+/* CÁC ỨNG DỤNG */
+.apps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.app {
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1px;
+    padding: 24px 16px;
+    border: 1px solid #e2eaf2;
+    border-radius: 17px;
+    background: white;
+    color: #294761;
+    text-decoration: none;
+    text-align: center;
+    box-shadow: 0 7px 22px rgba(31,57,86,.06);
+    transition: .2s;
+}
+
+.app:hover {
+    transform: translateY(-4px);
+    border-color: #b9d4e9;
+    box-shadow: 0 13px 28px rgba(31,86,130,.12);
+}
+
+.icon {
+    width: 70px;
+    height: 70px;
+    display: grid;
+    place-items: center;
+    border-radius: 18px;
+    background: #edf5fb;
+    color: #276b9e;
+    font-size: 45px;
+}
+
+.app:nth-child(2) .icon {
+    background: #eef6f3;
+    color: #32816f;
+}
+
+.app:nth-child(3) .icon {
+    background: #f1effa;
+    color: #7160a6;
+}
+
+.app-title {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.app-hint {
+    color: #8795a6;
+    font-size: 12px;
+}
+
+footer {
+    margin-top: 38px;
+    color: #9aa6b4;
+    text-align: center;
+    font-size: 16px;
+}
+
+/* GIAO DIỆN ĐIỆN THOẠI */
+@media (max-width: 680px) {
+    .page {
+        padding: 18px 14px 35px;
+    }
+
+    .owner {
+        padding: 22px 20px;
+    }
+
+    .owner-name {
+        font-size: 25px;
+    }
+
+    .apps {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .app {
+        min-height: 125px;
+        flex-direction: row;
+        justify-content: flex-start;
+        text-align: left;
+        padding: 18px 20px;
+    }
+
+    .icon {
+        flex: 0 0 58px;
+        width: 58px;
+        height: 58px;
+    }
+
+    .app-copy {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .heading {
+        margin: 36px 0 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="page">
+
+    <!-- THÔNG TIN CHỦ SỞ HỮU -->
+    <section class="owner">
+        <p class="eyebrow">Thông tin chủ sở hữu</p>
+
+        <h2 class="owner-name">
+            Phạm Văn Trường
+        </h2>
+
+        <div class="contact">
+            <span>☎ <strong>Điện thoại:</strong> 0908569379</span>
+
+            <span>✉ <strong>Email:</strong>
+                tuantruong2t@gmail.com
+            </span>
+        </div>
+    </section>
+
+    <!-- TIÊU ĐỀ CHÍNH -->
+    <section class="heading">
+        <h1>HỆ THỐNG TIỆN ÍCH</h1>
+
+        <p>
+            Kết nối nhanh các chương trình và công cụ làm việc
+        </p>
+    </section>
+
+    <!-- DANH SÁCH CHƯƠNG TRÌNH -->
+    <nav class="apps">
+        <!-- THI TRẮC NGHIỆM -->
+        <a class="app"
+        href="https://script.google.com/macros/s/AKfycbwLoUNFGBxL4nbPIuZbXW4xC6zTn56DIXPn0MVMInesImGs0hvK8b9vFGC1HsY3wx9nzw/exec">
+
+            <span class="icon">📚</span>
+
+            <span class="app-copy">
+                <span class="app-title">
+                    THI TRẮC NGHIỆM TRỰC TUYẾN
+                </span>
+            </span>
+
+        </a>
+
+        <!-- QUẢN LÝ THƯ VIỆN - BẠN ĐỌC-->
+        <!-- AI THỦ THƯ -->
+        <a class="app"
+        href="https://script.google.com/macros/s/AKfycbxM7Uf-6P4i5rIMOL_PCyxP0FHWo11K21ieZsUKTU-BQtT5yyE-pWC7sApP3jGJtjMSyQ/exec">
+
+			<span class="icon">👨‍📖</span>
+
+            <span class="app-copy">
+                <span class="app-title">
+                    QUẢN LÝ THƯ VIỆN - BẠN ĐỌC
+                </span>
+            </span>
+        </a>
+
+		<!-- QUẢN LÝ THƯ VIỆN - PHÂN LOẠI - BIÊN MỤC-->
+        <a class="app"
+        href="https://script.google.com/macros/s/AKfycbyxqxauiNRia5zUOCo2hsrewCYBfb6_Ck7nOvl_fwbNpvwYnXw-olRZ2X4eKs7B5Rmn/exec">
+
+            <span class="icon">📝</span>
+
+            <span class="app-copy">
+                <span class="app-title">
+                    PHÂN LOẠI - BIÊN MỤC
+                </span>
+            </span>
+        </a>
+		
+		<!-- AI THỦ THƯ -->
+        <a class="app"
+        href="">
+
+			<span class="icon">👤‍💻</span>
+
+            <span class="app-copy">
+                <span class="app-title">
+                    AI THỦ THƯ
+                </span>
+            </span>
+        </a>
+    </nav>
+
+    <footer>
+        HỆ THỐNG TIỆN ÍCH · KẾT NỐI CÁC ỨNG DỤNG
+    </footer>
+
+</main>
+
+</body>
+</html>
